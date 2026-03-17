@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.git/
+.gitignore
+.env
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+coverage.xml
+README.md
+docker-compose.yml

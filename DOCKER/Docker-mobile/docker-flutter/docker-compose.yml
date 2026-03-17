@@ -1,0 +1,7 @@
+services:
+  flutter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-flutter-template
+    command: flutter test

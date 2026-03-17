@@ -1,0 +1,11 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.git/
+.gitignore
+.idea/
+.vscode/
+README.md
+docker-compose.yml

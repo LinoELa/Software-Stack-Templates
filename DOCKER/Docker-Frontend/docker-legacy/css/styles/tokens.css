@@ -1,0 +1,19 @@
+:root {
+  --color-ink: #13315c;
+  --color-muted: #5b6472;
+  --color-gold: #f7b267;
+  --color-sand: #f9f4ef;
+  --color-mint: #c6f1e7;
+  --color-paper: rgba(255, 255, 255, 0.88);
+  --color-line: rgba(19, 49, 92, 0.12);
+  --shadow-soft: 0 24px 60px rgba(19, 49, 92, 0.12);
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: "Trebuchet MS", "Segoe UI", sans-serif;
+}

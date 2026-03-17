@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signal Deck</string>
+    <string name="screen_title">Signal Deck</string>
+    <string name="screen_subtitle">Android starter in Kotlin with Material components, searchable memos and a clean baseline to keep growing.</string>
+    <string name="title_hint">Memo title</string>
+    <string name="owner_hint">Owner</string>
+    <string name="lane_hint">Lane</string>
+    <string name="summary_hint">Summary</string>
+    <string name="status_hint">Initial status</string>
+    <string name="search_hint">Search memos</string>
+    <string name="filter_hint">Filter</string>
+    <string name="add_label">Add memo</string>
+    <string name="clear_label">Clear</string>
+    <string name="remove_label">Remove</string>
+    <string name="cycle_label">Cycle status</string>
+    <string name="empty_state">No memos match the current filters.</string>
+    <string name="memo_count_default">Visible memos: 3</string>
+    <string name="memo_count">Visible memos: %1$d</string>
+    <string name="memo_meta">%1$s · %2$s</string>
+    <string name="validation_required">This field is required.</string>
+</resources>

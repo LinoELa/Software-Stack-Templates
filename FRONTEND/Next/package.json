@@ -1,0 +1,19 @@
+{
+  "name": "legacy-next-starter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Next.js App Router starter with design-forward pages and reusable components",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}

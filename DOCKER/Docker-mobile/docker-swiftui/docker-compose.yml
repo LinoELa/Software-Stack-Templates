@@ -1,0 +1,6 @@
+services:
+  swiftui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-swiftui-template

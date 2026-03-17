@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#F5EFE8</color>
+    <color name="panel">#FFFDF9</color>
+    <color name="panelStroke">#D9D0C6</color>
+    <color name="ink">#17324D</color>
+    <color name="mutedInk">#5D6C7C</color>
+    <color name="primarySeed">#0F766E</color>
+    <color name="statusDraftBackground">#E5ECF6</color>
+    <color name="statusDraftText">#224466</color>
+    <color name="statusWorkingBackground">#FFF1D6</color>
+    <color name="statusWorkingText">#7A4C00</color>
+    <color name="statusReadyBackground">#D7F4E8</color>
+    <color name="statusReadyText">#1A6A43</color>
+    <color name="statusArchivedBackground">#E6E3EB</color>
+    <color name="statusArchivedText">#5A5468</color>
+</resources>

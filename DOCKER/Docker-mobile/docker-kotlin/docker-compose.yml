@@ -1,0 +1,7 @@
+services:
+  kotlin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-kotlin-template
+    command: gradle --no-daemon assembleDebug

@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+*.iml
+.git/
+.gitignore
+.idea/
+captures/
+README.md
+docker-compose.yml

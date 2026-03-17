@@ -1,0 +1,29 @@
+{
+  "name": "signal-deck-react-native",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "lint": "eslint .",
+    "docker:build": "docker build -t docker-react-native-template .",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-native": "^0.82.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/runtime": "^7.28.0",
+    "@react-native/babel-preset": "^0.82.0",
+    "@react-native/eslint-config": "^0.82.0",
+    "@react-native/metro-config": "^0.82.0",
+    "eslint": "^9.11.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

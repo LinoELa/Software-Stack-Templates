@@ -1,0 +1,11 @@
+services:
+  react:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-react-template
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped

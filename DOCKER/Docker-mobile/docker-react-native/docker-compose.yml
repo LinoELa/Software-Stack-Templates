@@ -1,0 +1,11 @@
+services:
+  react-native:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-react-native-template
+    env_file:
+      - .env
+    ports:
+      - "${METRO_PORT:-8081}:8081"
+    restart: unless-stopped

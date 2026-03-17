@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legacy CSS Starter</title>
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero panel">
+        <p class="eyebrow">CSS Starter</p>
+        <h1>Design tokens, layout rules and reusable blocks from the first commit.</h1>
+        <p class="lead">
+          This starter is meant for classic frontends where CSS organization matters more than tooling.
+        </p>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading">
+          <p class="eyebrow">Tokens</p>
+          <h2>Core palette and spacing rhythm.</h2>
+        </div>
+        <div class="swatch-grid">
+          <article class="swatch swatch--navy"><span>Navy</span><strong>#13315c</strong></article>
+          <article class="swatch swatch--gold"><span>Gold</span><strong>#f7b267</strong></article>
+          <article class="swatch swatch--sand"><span>Sand</span><strong>#f9f4ef</strong></article>
+          <article class="swatch swatch--mint"><span>Mint</span><strong>#c6f1e7</strong></article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading">
+          <p class="eyebrow">Components</p>
+          <h2>Cards and callouts with a single visual language.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Buttons</h3>
+            <p>Clear hierarchy with strong primary and quieter secondary actions.</p>
+            <div class="button-row">
+              <a class="button button--primary" href="#">Primary</a>
+              <a class="button button--secondary" href="#">Secondary</a>
+            </div>
+          </article>
+          <article class="feature-card">
+            <h3>Cards</h3>
+            <p>Reusable spacing, border and shadow decisions already centralized.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Sections</h3>
+            <p>Each section uses the same shell so pages stay consistent as they grow.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

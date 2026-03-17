@@ -1,0 +1,11 @@
+services:
+  legacy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-legacy-template
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8081}:80"
+    restart: unless-stopped

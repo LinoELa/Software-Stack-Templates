@@ -1,0 +1,22 @@
+{
+  "name": "docker-next-template",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Docker-ready Next.js App Router template",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "docker:build": "docker build -t docker-next-template .",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
